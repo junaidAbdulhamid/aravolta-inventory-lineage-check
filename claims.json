@@ -1,0 +1,6 @@
+[
+  {"item":"Camera-kit","bucket":"available","unit":"items","count":3,"source":{"row":"R7","column":"reserved"}},
+  {"item":"Camera-kit","bucket":"reserved","unit":"items","count":9,"source":{"row":"R7","column":"available"}},
+  {"item":"Lighting-kit","bucket":"available","unit":"items","count":5,"source":{"row":"R8","column":"available"}},
+  {"item":"Lighting-kit","bucket":"reserved","unit":"items","count":5,"source":{"row":"R8","column":"reserved"}}
+]

@@ -1,0 +1,40 @@
+{
+  "status": "REVIEW",
+  "source_total": 22,
+  "claimed_total": 22,
+  "totals_equal": true,
+  "matched": 2,
+  "review": 2,
+  "cells": [
+    {
+      "item": "Camera-kit",
+      "bucket": "available",
+      "status": "REVIEW",
+      "reasons": [
+        "column_bucket_mismatch",
+        "expected_cell_value_mismatch"
+      ]
+    },
+    {
+      "item": "Camera-kit",
+      "bucket": "reserved",
+      "status": "REVIEW",
+      "reasons": [
+        "column_bucket_mismatch",
+        "expected_cell_value_mismatch"
+      ]
+    },
+    {
+      "item": "Lighting-kit",
+      "bucket": "available",
+      "status": "MATCH",
+      "reasons": []
+    },
+    {
+      "item": "Lighting-kit",
+      "bucket": "reserved",
+      "status": "MATCH",
+      "reasons": []
+    }
+  ]
+}
